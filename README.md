@@ -1,5 +1,9 @@
 # Technical Exercise — sap-cxii-tech-ex-02
 
+> **Solution:** See **[SOLUTION.md](./SOLUTION.md)** for setup instructions, design decisions, and Part 4 write-up.
+
+---
+
 ## Goal
 
 Build a data ETL microservice that ingests customer order data from CSV files, cleans/transforms the data, and exposes it via a simple query API. The emphasis is on data processing, system design, API development, and deployability — not on machine learning.

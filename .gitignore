@@ -1,0 +1,8 @@
+*.local.md
+orders.db
+__pycache__/
+*.pyc
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.env
